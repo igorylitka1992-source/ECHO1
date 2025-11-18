@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ECHO — цифровое эхо души</title>
+  <meta name="description" content="ECHO — платформа цифрового самосознания: Mind Mirror, SelfTwin, Memory Cloud." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="manifest" href="assets/manifest.json" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div id="awakening" class="awakening">
+    <div class="awakening-card">
+      <div class="awakening-eye"></div>
+      <div id="awakening-text" class="awakening-text"> </div>
+    </div>
+  </div>
+  <div class="wrap" aria-hidden="true">
+    <header>
+      <div class="brand">
+        <div class="logomark card">
+          <img src="assets/logo.svg" alt="ECHO logo" class="logo-img"/>
+        </div>
+        <div>
+          <div class="brand-title">ECHO</div>
+          <div class="brand-sub">Цифровое эхо души</div>
+        </div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:12px;align-items:center">
+        <nav class="nav">
+          <a href="#about">О проекте</a>
+          <a href="#product">Продукты</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero card">
+        <div class="hero-left">
+          <h1 id="hero-title" class="hero-title"> </h1>
+          <p class="lead">ECHO — платформа, которая с помощью нейросетей и биометрии создаёт персональное цифровое отражение.</p>
+
+          <div class="cta">
+            <button class="btn btn-primary" onclick="openModal()">Записаться на демо</button>
+            <button class="btn btn-ghost" onclick="explore()">Посмотреть продукт</button>
+          </div>
+
+          <form id="lead" action="https://formsubmit.co/echo-contact@formspree.io" method="POST" class="lead-form">
+            <input type="hidden" name="_subject" value="ECHO: ранний доступ">
+            <input type="hidden" name="_captcha" value="false">
+            <input name="email" placeholder="your@email.ru" required />
+            <button class="btn btn-primary" type="submit">Получить доступ</button>
+          </form>
+        </div>
+
+        <aside class="panel">
+          <div class="visual" id="visual">
+            <div class="eye" id="eye"></div>
+            <div class="infinity" id="infinity">∞</div>
+          </div>
+          <div class="visual-desc">ECHO Mind Mirror — голографическая визуализация эмоций в реальном времени.</div>
+        </aside>
+      </section>
+
+      <section class="section features" id="about">
+        <div class="feature card">
+          <div class="f-title">SelfTwin — виртуальное «я»</div>
+          <div class="f-desc">AI-двойник, который учится у вас: стиль, память, ценности.</div>
+        </div>
+        <div class="feature card">
+          <div class="f-title">Mind Mirror</div>
+          <div class="f-desc">Иммерсивная визуализация текущего эмоционального состояния в VR/AR.</div>
+        </div>
+        <div class="feature card">
+          <div class="f-title">Memory Cloud</div>
+          <div class="f-desc">Динамическое хранение воспоминаний как AI-сцены.</div>
+        </div>
+      </section>
+
+      <section id="product" class="section card">
+        <h2>Как это работает</h2>
+        <p class="muted">ECHO собирает ваши данные, создаёт SoulMesh и визуализирует внутренние паттерны.</p>
+      </section>
+
+      <section id="pricing" class="section card">
+        <h2>Тарифы</h2>
+        <div class="pricing">
+          <div class="price-card">
+            <div class="price-title">Seed</div>
+            <div class="price">0 ₽</div>
+            <div class="price-desc">Пилот: базовый SelfTwin, 100МБ</div>
+          </div>
+          <div class="price-card">
+            <div class="price-title">Creator</div>
+            <div class="price">1990 ₽/мес</div>
+            <div class="price-desc">Расширенный SelfTwin, голос</div>
+          </div>
+          <div class="price-card">
+            <div class="price-title">Legacy</div>
+            <div class="price">по запросу</div>
+            <div class="price-desc">Корпоративные и вечные пакеты</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section card">
+        <h2>Контакты и демо</h2>
+        <p class="muted">Готов показать рабочий прототип. Оставьте e‑mail.</p>
+        <form action="https://formsubmit.co/echo-contact@formspree.io" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="ECHO: заявка с сайта">
+          <input type="hidden" name="_captcha" value="false">
+          <input name="name" placeholder="Имя" />
+          <input name="email" placeholder="email" required />
+          <button class="btn btn-primary" type="submit">Записаться на демо</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div>© ECHO — цифровое эхо души</div>
+      <div class="footer-right">Igor | igorylitka1992-source — 2025</div>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modal-card card">
+      <h3>Запись на демо</h3>
+      <p class="muted">Оставьте контакты — мы свяжемся и покажем прототип.</p>
+      <form action="https://formsubmit.co/echo-contact@formspree.io" method="POST">
+        <input type="hidden" name="_subject" value="ECHO: запись на демо">
+        <input type="hidden" name="_captcha" value="false">
+        <input name="email" placeholder="email" required />
+        <div class="modal-actions">
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <button type="button" class="btn btn-ghost" onclick="closeModal()">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
